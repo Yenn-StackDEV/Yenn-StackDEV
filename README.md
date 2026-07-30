@@ -1,16 +1,28 @@
-## Hi there 👋
+# Yenny Stefhania Torres Ayala
 
-<!--
-**Yenn-StackDEV/Yenn-StackDEV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | Business Intelligence | Reporting**
 
-Here are some ideas to get you started:
+Analista de datos con 3 años de trayectoria profesional, enfocada en reportería, visualización de datos y automatización de procesos para operaciones de e-commerce y cuentas corporativas internacionales.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+Power BI
+DAX
+Power Query
+SQL
+Python (pandas)
+Excel Avanzado
+Salesforce
+
+### En qué trabajo
+- Construcción y automatización de reportes ejecutivos (Excel → Python → Power BI)
+- Dashboards interactivos para seguimiento de KPIs comerciales
+- Procesos ETL: limpieza, transformación y consolidación de datos
+
+### Formación
+- Ingeniería de Sistemas — UNAD *(en curso)*
+- Tecnólogo en Análisis y Desarrollo de Software — SENA
+- Google Data Analytics Professional Certificate — Coursera
+- Python Essentials 1 y 2 — Cisco / Python Institute
+
+### Contacto
+[LinkedIn](https://www.linkedin.com/in/yenny-torres-ayala-4340b5377) · yennytorresayala@gmail.com
